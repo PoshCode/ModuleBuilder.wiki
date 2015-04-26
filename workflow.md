@@ -2,4 +2,5 @@ Here are the difference scenarios that this module will address
 
 1. [[New Module|Workflow - New Module]] - This is the most common case, will address all creation aspects
 2. [[Current Module|Workflows - Current Module]] - This will take a module already in development and make it conform to the project structure *own the module and want to make it OS vs help someone that is already in progress*
-3. [[Publish|Workflow - Publish]] - This will be the process of creating a release and publishing it
+3. [[Update Module|Workflow - Update Module]] - This does stuff like adding functions/files to psd1, cleaning
+4. [[Publish|Workflow - Publish]] - This will be the process of creating a release and publishing it

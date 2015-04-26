@@ -1,5 +1,5 @@
 Here are the difference scenarios that this module will address
 
-1) [[New Module|workflow-newmodule]] - This is the most common case, will address all creation aspects
-2) [[Current Module|workflows-currentmodule]] - This will take a module already in development and make it conform to the project structure 
-3) [[Publish|workflow-publish]] - This will be the process of creating a release and publishing it
+1. [[New Module|workflow-newmodule]] - This is the most common case, will address all creation aspects
+2. [[Current Module|workflows-currentmodule]] - This will take a module already in development and make it conform to the project structure 
+3. [[Publish|workflow-publish]] - This will be the process of creating a release and publishing it

@@ -4,7 +4,7 @@ Just trying to list out some online free tools that will help with app developme
 ## Tool List ##
 ### Communication ###
 Name|Free|Supported
----|---
+---|---|---
 [Gitter](https://gitter.im/)|[x]|Undetermined
 [Slack](https://slack.com/)|[x]|UND
 

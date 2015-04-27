@@ -3,10 +3,10 @@ Just trying to list out some online free tools that will help with app developme
 
 ## Tool List ##
 ### Communication ###
-Name|Supported
+Name|Free|Supported
 ---|---
-[Gitter](https://gitter.im/)|Undetermined
-[Slack](https://slack.com/)|UND
+[Gitter](https://gitter.im/)|[x]|Undetermined
+[Slack](https://slack.com/)|[x]|UND
 
 ### Continious Integration ###
 Name|Supported

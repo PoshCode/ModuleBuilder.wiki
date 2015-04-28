@@ -6,7 +6,8 @@ The primary info regarding the goals/features of this module are presented in th
 - [[Workflow/Usage cases|Workflow]]
 - [[Cmdlet List (pre-dev)|Cmdlets]]
 - [[Requirements|Requirements]]
-- [[Integrated tools|Integration]]
+- [[GitHub Integrated tools|Integration]]
+- [[Development Tools|Dev Tools]]
 
 
 If you have any thoughts please feel free to submit an Issue!

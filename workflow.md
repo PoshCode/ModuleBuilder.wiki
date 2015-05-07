@@ -6,3 +6,6 @@ Here are the difference scenarios that this module will address
 4. [[Fork Module|Workflows - Fork Module]] - If you plan on helping someone else work on a module.
 5. [[Update Module|Workflow - Update Module]] - This does stuff like adding functions/files to psd1, cleaning
 6. [[Publish|Workflow - Publish]] - This will be the process of creating a release and publishing it
+
+
+Note: When you fork an upstream remote should be added for sync

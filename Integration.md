@@ -5,7 +5,7 @@ Just trying to list out some online free tools that will help with app developme
 ### Communication ###
 Name|Free|Supported
 ---|---|---
-[Gitter](https://gitter.im/)|[x][check-orange]|Undetermined
+[Gitter](https://gitter.im/)|[x]|Undetermined
 [Slack](https://slack.com/)|[x]|UND
 
 ### Continious Integration ###

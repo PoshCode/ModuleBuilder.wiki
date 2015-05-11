@@ -12,6 +12,7 @@ Name|Free|Supported
 Name|Supported
 ---|---
 [AppVeyor](http://www.appveyor.com/)|Undetermined
+[CodeCov](https://codecov.io/)
 
 ### Agile/Task Management ###
 Name|Supported

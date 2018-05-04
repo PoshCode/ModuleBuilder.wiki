@@ -6,18 +6,18 @@ Just trying to list out some online free tools that will help with app developme
 Name|Free|Supported
 ---|---|---
 [Gitter](https://gitter.im/)|[x]|Undetermined
-[Slack](https://slack.com/)|[x]|UND
+[Slack](https://slack.com/)|[x]|Undetermined
 
-### Continious Integration ###
+### Continuous Integration ###
 Name|Supported
 ---|---
 [AppVeyor](http://www.appveyor.com/)|Undetermined
-[CodeCov](https://codecov.io/)|UND
+[CodeCov](https://codecov.io/)|Undetermined
 
 ### Agile/Task Management ###
 Name|Supported
 ---|---
 [Waffle.io](https://waffle.io/)|Undetermined
-
+[Trello](https://trello.com/)|Undetermined
 
 

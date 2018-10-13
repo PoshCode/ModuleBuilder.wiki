@@ -1,4 +1,4 @@
-Here are the difference scenarios that this module will address
+Here are the different scenarios that this module will address
 
 1. [[New Module|Workflow - New Module]] - This is the most common case, will address all creation aspects
 2. [[Update Module|Workflow - Update Module]] - This is what happens when a module needs to be updated
